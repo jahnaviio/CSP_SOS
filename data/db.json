@@ -1,0 +1,1773 @@
+{
+  "sos_alerts": [
+    {
+      "id": "d44ht010f",
+      "_id": "d44ht010f",
+      "coordinates": {
+        "lat": 17.385,
+        "lng": 78.4867
+      },
+      "category": "medical",
+      "message": "MEDICAL EMERGENCY triggered via Nexora. Live GPS location attached. Dispatching assistance immediately.",
+      "severity": "critical",
+      "phoneFallback": "+91 91100 22200",
+      "status": "active",
+      "timestamp": "2026-07-05T16:44:07.363Z"
+    },
+    {
+      "id": "mu98lpj9u",
+      "_id": "mu98lpj9u",
+      "coordinates": {
+        "lat": 17.385,
+        "lng": 78.4867
+      },
+      "category": "medical",
+      "message": "MEDICAL EMERGENCY triggered via Nexora. Live GPS location attached. Dispatching assistance immediately.",
+      "severity": "critical",
+      "phoneFallback": "+91 91100 22200",
+      "status": "active",
+      "timestamp": "2026-07-05T16:44:17.958Z"
+    }
+  ],
+  "vehicle_help": [
+    {
+      "id": "lpfnyl96e",
+      "_id": "lpfnyl96e",
+      "coordinates": {
+        "lat": 17.385,
+        "lng": 78.4867
+      },
+      "category": "puncture",
+      "message": "Flat tyre near the main road junction.",
+      "severity": "high",
+      "phone": "9876543210",
+      "eta": "10 mins",
+      "distanceText": "1.38 km",
+      "assignedProvider": "HP AutoAid & Fuel Bunk",
+      "providerPhone": "+91 98480 22338",
+      "status": "dispatched",
+      "timestamp": "2026-07-05T16:42:10.553Z"
+    }
+  ],
+  "civic_reports": [],
+  "user_locations": [
+    {
+      "id": "53tipc143",
+      "_id": "53tipc143",
+      "coordinates": {
+        "lat": 17.69378074435794,
+        "lng": 83.16473077775517
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:45:42.463Z",
+      "isActive": true
+    },
+    {
+      "id": "8x1a3rcrv",
+      "_id": "8x1a3rcrv",
+      "coordinates": {
+        "lat": 17.693550768582888,
+        "lng": 83.16469256775206
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:45:53.103Z",
+      "isActive": true
+    },
+    {
+      "id": "ci1yqc62j",
+      "_id": "ci1yqc62j",
+      "coordinates": {
+        "lat": 17.693497601290318,
+        "lng": 83.16497649543712
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:46:06.874Z",
+      "isActive": true
+    },
+    {
+      "id": "mu6q5lhdi",
+      "_id": "mu6q5lhdi",
+      "coordinates": {
+        "lat": 17.69340751301114,
+        "lng": 83.16480741970274
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:46:20.592Z",
+      "isActive": true
+    },
+    {
+      "id": "xfnvui1ym",
+      "_id": "xfnvui1ym",
+      "coordinates": {
+        "lat": 17.69365992486329,
+        "lng": 83.16493658529072
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:46:34.657Z",
+      "isActive": true
+    },
+    {
+      "id": "gj9x6d2ig",
+      "_id": "gj9x6d2ig",
+      "coordinates": {
+        "lat": 17.693083247865367,
+        "lng": 83.1645681459361
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:46:45.469Z",
+      "isActive": true
+    },
+    {
+      "id": "fm60j1czd",
+      "_id": "fm60j1czd",
+      "coordinates": {
+        "lat": 17.693448834878282,
+        "lng": 83.16481542271347
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:46:59.467Z",
+      "isActive": true
+    },
+    {
+      "id": "nv3ahxtos",
+      "_id": "nv3ahxtos",
+      "coordinates": {
+        "lat": 17.69303605351854,
+        "lng": 83.16475274823831
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:47:10.170Z",
+      "isActive": true
+    },
+    {
+      "id": "traud8tjm",
+      "_id": "traud8tjm",
+      "coordinates": {
+        "lat": 17.69325693587995,
+        "lng": 83.16473898996497
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:47:21.239Z",
+      "isActive": true
+    },
+    {
+      "id": "v08pklycg",
+      "_id": "v08pklycg",
+      "coordinates": {
+        "lat": 17.693226978216256,
+        "lng": 83.16473712759888
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:47:32.278Z",
+      "isActive": true
+    },
+    {
+      "id": "3kh7m8ib3",
+      "_id": "3kh7m8ib3",
+      "coordinates": {
+        "lat": 17.69309370702403,
+        "lng": 83.16450199759704
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:47:43.287Z",
+      "isActive": true
+    },
+    {
+      "id": "2blgrfge2",
+      "_id": "2blgrfge2",
+      "coordinates": {
+        "lat": 17.69296642881629,
+        "lng": 83.16488611208757
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:47:54.381Z",
+      "isActive": true
+    },
+    {
+      "id": "7sibh5p8p",
+      "_id": "7sibh5p8p",
+      "coordinates": {
+        "lat": 17.693025684842887,
+        "lng": 83.1645260271719
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:48:05.636Z",
+      "isActive": true
+    },
+    {
+      "id": "owsidtse0",
+      "_id": "owsidtse0",
+      "coordinates": {
+        "lat": 17.69334948235053,
+        "lng": 83.164675202011
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:48:16.572Z",
+      "isActive": true
+    },
+    {
+      "id": "rxcztconb",
+      "_id": "rxcztconb",
+      "coordinates": {
+        "lat": 17.693495291824703,
+        "lng": 83.16469505812564
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:48:27.950Z",
+      "isActive": true
+    },
+    {
+      "id": "rbcbpytwn",
+      "_id": "rbcbpytwn",
+      "coordinates": {
+        "lat": 17.693035809623034,
+        "lng": 83.16498950252692
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:48:38.716Z",
+      "isActive": true
+    },
+    {
+      "id": "8go7sjjxq",
+      "_id": "8go7sjjxq",
+      "coordinates": {
+        "lat": 17.692870029763046,
+        "lng": 83.16489248197021
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:48:49.785Z",
+      "isActive": true
+    },
+    {
+      "id": "jd7r8e4ou",
+      "_id": "jd7r8e4ou",
+      "coordinates": {
+        "lat": 17.693176331792976,
+        "lng": 83.16444987190388
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:49:01.195Z",
+      "isActive": true
+    },
+    {
+      "id": "e5zw8nvz3",
+      "_id": "e5zw8nvz3",
+      "coordinates": {
+        "lat": 17.693378871710834,
+        "lng": 83.16477441271842
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:49:11.961Z",
+      "isActive": true
+    },
+    {
+      "id": "xyt78n56w",
+      "_id": "xyt78n56w",
+      "coordinates": {
+        "lat": 17.69304882293292,
+        "lng": 83.164528675039
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:49:23.510Z",
+      "isActive": true
+    },
+    {
+      "id": "bo2f3h4po",
+      "_id": "bo2f3h4po",
+      "coordinates": {
+        "lat": 17.693191544260927,
+        "lng": 83.16492028740448
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:49:34.724Z",
+      "isActive": true
+    },
+    {
+      "id": "3focw59xa",
+      "_id": "3focw59xa",
+      "coordinates": {
+        "lat": 17.693458165435718,
+        "lng": 83.16439721658507
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:49:45.922Z",
+      "isActive": true
+    },
+    {
+      "id": "b5j14oxcx",
+      "_id": "b5j14oxcx",
+      "coordinates": {
+        "lat": 17.69318102664079,
+        "lng": 83.16450886531403
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:49:56.844Z",
+      "isActive": true
+    },
+    {
+      "id": "pu5o7o7wj",
+      "_id": "pu5o7o7wj",
+      "coordinates": {
+        "lat": 17.693603487543786,
+        "lng": 83.1646106291553
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:50:08.190Z",
+      "isActive": true
+    },
+    {
+      "id": "42w4hv9i9",
+      "_id": "42w4hv9i9",
+      "coordinates": {
+        "lat": 17.69334243046919,
+        "lng": 83.16458683227812
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:50:19.049Z",
+      "isActive": true
+    },
+    {
+      "id": "5pjj5d65e",
+      "_id": "5pjj5d65e",
+      "coordinates": {
+        "lat": 17.693113054332407,
+        "lng": 83.16464138085041
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:50:30.086Z",
+      "isActive": true
+    },
+    {
+      "id": "xgrqezbm0",
+      "_id": "xgrqezbm0",
+      "coordinates": {
+        "lat": 17.69306969980175,
+        "lng": 83.16457189988354
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:50:41.544Z",
+      "isActive": true
+    },
+    {
+      "id": "pzksnpkzx",
+      "_id": "pzksnpkzx",
+      "coordinates": {
+        "lat": 17.69347795478527,
+        "lng": 83.16488845485331
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:50:52.993Z",
+      "isActive": true
+    },
+    {
+      "id": "rkv4t8iat",
+      "_id": "rkv4t8iat",
+      "coordinates": {
+        "lat": 17.693386096141403,
+        "lng": 83.16475343314517
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:51:04.204Z",
+      "isActive": true
+    },
+    {
+      "id": "tjhr2op9k",
+      "_id": "tjhr2op9k",
+      "coordinates": {
+        "lat": 17.693140909436345,
+        "lng": 83.16461743224947
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:51:15.445Z",
+      "isActive": true
+    },
+    {
+      "id": "ucb3lxy5m",
+      "_id": "ucb3lxy5m",
+      "coordinates": {
+        "lat": 17.69306120807676,
+        "lng": 83.16456245123872
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:51:26.581Z",
+      "isActive": true
+    },
+    {
+      "id": "q87pqfovo",
+      "_id": "q87pqfovo",
+      "coordinates": {
+        "lat": 17.693306124240706,
+        "lng": 83.16467298709895
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:51:37.370Z",
+      "isActive": true
+    },
+    {
+      "id": "4hv2otrw9",
+      "_id": "4hv2otrw9",
+      "coordinates": {
+        "lat": 17.69324797987258,
+        "lng": 83.16460497618095
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:51:48.506Z",
+      "isActive": true
+    },
+    {
+      "id": "ozcf7q1a2",
+      "_id": "ozcf7q1a2",
+      "coordinates": {
+        "lat": 17.693249971299952,
+        "lng": 83.16459404880995
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:52:00.039Z",
+      "isActive": true
+    },
+    {
+      "id": "qeq1il11a",
+      "_id": "qeq1il11a",
+      "coordinates": {
+        "lat": 17.69332150040761,
+        "lng": 83.16471979832282
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:52:10.846Z",
+      "isActive": true
+    },
+    {
+      "id": "i6q3xtbgt",
+      "_id": "i6q3xtbgt",
+      "coordinates": {
+        "lat": 17.693130446297342,
+        "lng": 83.16459553776144
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:52:21.934Z",
+      "isActive": true
+    },
+    {
+      "id": "l85uxlanw",
+      "_id": "l85uxlanw",
+      "coordinates": {
+        "lat": 17.693712511861396,
+        "lng": 83.16465663813779
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:52:33.023Z",
+      "isActive": true
+    },
+    {
+      "id": "zxph8b0b2",
+      "_id": "zxph8b0b2",
+      "coordinates": {
+        "lat": 17.693544613907008,
+        "lng": 83.16455392566972
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:52:44.536Z",
+      "isActive": true
+    },
+    {
+      "id": "k5e7ics77",
+      "_id": "k5e7ics77",
+      "coordinates": {
+        "lat": 17.693221732362108,
+        "lng": 83.1648775855186
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:52:55.678Z",
+      "isActive": true
+    },
+    {
+      "id": "thn15l26k",
+      "_id": "thn15l26k",
+      "coordinates": {
+        "lat": 17.693589440276284,
+        "lng": 83.16459998060186
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:53:07.549Z",
+      "isActive": true
+    },
+    {
+      "id": "25j1l8udk",
+      "_id": "25j1l8udk",
+      "coordinates": {
+        "lat": 17.693326126378118,
+        "lng": 83.16467438523972
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:53:18.727Z",
+      "isActive": true
+    },
+    {
+      "id": "0b1pbjl1c",
+      "_id": "0b1pbjl1c",
+      "coordinates": {
+        "lat": 17.693424303490428,
+        "lng": 83.16476848710491
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:53:30.188Z",
+      "isActive": true
+    },
+    {
+      "id": "eehg61110",
+      "_id": "eehg61110",
+      "coordinates": {
+        "lat": 17.69335561597653,
+        "lng": 83.16477351544758
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:53:41.426Z",
+      "isActive": true
+    },
+    {
+      "id": "jb7s02xyg",
+      "_id": "jb7s02xyg",
+      "coordinates": {
+        "lat": 17.693065827613108,
+        "lng": 83.16459653775351
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:53:52.506Z",
+      "isActive": true
+    },
+    {
+      "id": "sl5gd9jk8",
+      "_id": "sl5gd9jk8",
+      "coordinates": {
+        "lat": 17.693686663762588,
+        "lng": 83.16486936536985
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:54:03.392Z",
+      "isActive": true
+    },
+    {
+      "id": "75dcal2tc",
+      "_id": "75dcal2tc",
+      "coordinates": {
+        "lat": 17.69343049478065,
+        "lng": 83.16470173937778
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:54:14.885Z",
+      "isActive": true
+    },
+    {
+      "id": "x77wpbkkf",
+      "_id": "x77wpbkkf",
+      "coordinates": {
+        "lat": 17.693587667699976,
+        "lng": 83.16460802926223
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:54:25.759Z",
+      "isActive": true
+    },
+    {
+      "id": "72ht6qbbu",
+      "_id": "72ht6qbbu",
+      "coordinates": {
+        "lat": 17.693115974844545,
+        "lng": 83.1645541584511
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:54:37.111Z",
+      "isActive": true
+    },
+    {
+      "id": "g7w384lvk",
+      "_id": "g7w384lvk",
+      "coordinates": {
+        "lat": 17.69386051004194,
+        "lng": 83.16473590619438
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:54:49.354Z",
+      "isActive": true
+    },
+    {
+      "id": "y7gd6w6xm",
+      "_id": "y7gd6w6xm",
+      "coordinates": {
+        "lat": 17.693516743232852,
+        "lng": 83.16483564599558
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:55:00.007Z",
+      "isActive": true
+    },
+    {
+      "id": "w84whe32p",
+      "_id": "w84whe32p",
+      "coordinates": {
+        "lat": 17.693124875967403,
+        "lng": 83.16484530862289
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:55:11.141Z",
+      "isActive": true
+    },
+    {
+      "id": "lo60av6fp",
+      "_id": "lo60av6fp",
+      "coordinates": {
+        "lat": 17.693334086676266,
+        "lng": 83.16467271302201
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:55:22.345Z",
+      "isActive": true
+    },
+    {
+      "id": "5noklh5wa",
+      "_id": "5noklh5wa",
+      "coordinates": {
+        "lat": 17.693209237046826,
+        "lng": 83.1647878371014
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:55:33.179Z",
+      "isActive": true
+    },
+    {
+      "id": "0emhprcv3",
+      "_id": "0emhprcv3",
+      "coordinates": {
+        "lat": 17.69378393536138,
+        "lng": 83.16469475437657
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:55:44.387Z",
+      "isActive": true
+    },
+    {
+      "id": "6106swd7d",
+      "_id": "6106swd7d",
+      "coordinates": {
+        "lat": 17.69328325409365,
+        "lng": 83.16475816493835
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:55:55.798Z",
+      "isActive": true
+    },
+    {
+      "id": "n02kxav3l",
+      "_id": "n02kxav3l",
+      "coordinates": {
+        "lat": 17.69346813875527,
+        "lng": 83.16464710492845
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:56:06.730Z",
+      "isActive": true
+    },
+    {
+      "id": "ifbflj9iv",
+      "_id": "ifbflj9iv",
+      "coordinates": {
+        "lat": 17.69350078833255,
+        "lng": 83.16463387445586
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:56:18.036Z",
+      "isActive": true
+    },
+    {
+      "id": "7lyr2wd27",
+      "_id": "7lyr2wd27",
+      "coordinates": {
+        "lat": 17.693203517594192,
+        "lng": 83.16463574734006
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:56:28.822Z",
+      "isActive": true
+    },
+    {
+      "id": "0of870y4y",
+      "_id": "0of870y4y",
+      "coordinates": {
+        "lat": 17.69314658232128,
+        "lng": 83.16460145859978
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:56:39.906Z",
+      "isActive": true
+    },
+    {
+      "id": "3oqpuy5v0",
+      "_id": "3oqpuy5v0",
+      "coordinates": {
+        "lat": 17.69343232959512,
+        "lng": 83.16473011182123
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:56:50.945Z",
+      "isActive": true
+    },
+    {
+      "id": "gd7iqvmf6",
+      "_id": "gd7iqvmf6",
+      "coordinates": {
+        "lat": 17.693521707193263,
+        "lng": 83.16491788900642
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:57:02.438Z",
+      "isActive": true
+    },
+    {
+      "id": "slax39p4d",
+      "_id": "slax39p4d",
+      "coordinates": {
+        "lat": 17.69364869449006,
+        "lng": 83.16470968679111
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:57:13.301Z",
+      "isActive": true
+    },
+    {
+      "id": "lv7kwzop1",
+      "_id": "lv7kwzop1",
+      "coordinates": {
+        "lat": 17.69349119695224,
+        "lng": 83.16462199150432
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:57:24.673Z",
+      "isActive": true
+    },
+    {
+      "id": "jq7nid2yk",
+      "_id": "jq7nid2yk",
+      "coordinates": {
+        "lat": 17.69319642517178,
+        "lng": 83.16462054440227
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:57:35.479Z",
+      "isActive": true
+    },
+    {
+      "id": "43yx3lbbf",
+      "_id": "43yx3lbbf",
+      "coordinates": {
+        "lat": 17.693451231682186,
+        "lng": 83.16472732249348
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:57:46.542Z",
+      "isActive": true
+    },
+    {
+      "id": "p3udsw2i9",
+      "_id": "p3udsw2i9",
+      "coordinates": {
+        "lat": 17.693421186348317,
+        "lng": 83.1645200670943
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:57:57.622Z",
+      "isActive": true
+    },
+    {
+      "id": "t7jj57fh5",
+      "_id": "t7jj57fh5",
+      "coordinates": {
+        "lat": 17.693193710601847,
+        "lng": 83.16461098043605
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:58:09.034Z",
+      "isActive": true
+    },
+    {
+      "id": "t8bqcrafk",
+      "_id": "t8bqcrafk",
+      "coordinates": {
+        "lat": 17.693274120604745,
+        "lng": 83.1649337093137
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:58:19.906Z",
+      "isActive": true
+    },
+    {
+      "id": "6l592uwhy",
+      "_id": "6l592uwhy",
+      "coordinates": {
+        "lat": 17.693260885684122,
+        "lng": 83.16475959623125
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:58:31.089Z",
+      "isActive": true
+    },
+    {
+      "id": "4ld8h24d8",
+      "_id": "4ld8h24d8",
+      "coordinates": {
+        "lat": 17.693073028813686,
+        "lng": 83.16471682661307
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:58:42.061Z",
+      "isActive": true
+    },
+    {
+      "id": "8u64bdoy5",
+      "_id": "8u64bdoy5",
+      "coordinates": {
+        "lat": 17.69377717720371,
+        "lng": 83.16461724413055
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:58:53.655Z",
+      "isActive": true
+    },
+    {
+      "id": "oacy7s37v",
+      "_id": "oacy7s37v",
+      "coordinates": {
+        "lat": 17.6937780485715,
+        "lng": 83.16457981206784
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:59:04.607Z",
+      "isActive": true
+    },
+    {
+      "id": "l7i0mtqf6",
+      "_id": "l7i0mtqf6",
+      "coordinates": {
+        "lat": 17.693049045753977,
+        "lng": 83.1645531980524
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:59:15.624Z",
+      "isActive": true
+    },
+    {
+      "id": "hvq3szv2v",
+      "_id": "hvq3szv2v",
+      "coordinates": {
+        "lat": 17.693367279108042,
+        "lng": 83.16470964297218
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:59:27.264Z",
+      "isActive": true
+    },
+    {
+      "id": "3992e0qux",
+      "_id": "3992e0qux",
+      "coordinates": {
+        "lat": 17.693421932304652,
+        "lng": 83.16466835242649
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:59:39.892Z",
+      "isActive": true
+    },
+    {
+      "id": "1f4zml2zv",
+      "_id": "1f4zml2zv",
+      "coordinates": {
+        "lat": 17.693231825133033,
+        "lng": 83.16477748361274
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T16:59:49.962Z",
+      "isActive": true
+    },
+    {
+      "id": "86ewzfpd0",
+      "_id": "86ewzfpd0",
+      "coordinates": {
+        "lat": 17.693121905546786,
+        "lng": 83.16459465086416
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:00:01.925Z",
+      "isActive": true
+    },
+    {
+      "id": "iza443ozu",
+      "_id": "iza443ozu",
+      "coordinates": {
+        "lat": 17.693465581637867,
+        "lng": 83.16479835609942
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:00:12.550Z",
+      "isActive": true
+    },
+    {
+      "id": "wqraw1sy4",
+      "_id": "wqraw1sy4",
+      "coordinates": {
+        "lat": 17.69377542167222,
+        "lng": 83.1646472829248
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:00:23.644Z",
+      "isActive": true
+    },
+    {
+      "id": "f1u4f75l7",
+      "_id": "f1u4f75l7",
+      "coordinates": {
+        "lat": 17.69333490371769,
+        "lng": 83.16487131461237
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:00:34.960Z",
+      "isActive": true
+    },
+    {
+      "id": "dorsh4kyt",
+      "_id": "dorsh4kyt",
+      "coordinates": {
+        "lat": 17.693702805023815,
+        "lng": 83.16482929666894
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:00:46.154Z",
+      "isActive": true
+    },
+    {
+      "id": "o9bmhomt3",
+      "_id": "o9bmhomt3",
+      "coordinates": {
+        "lat": 17.693236295789376,
+        "lng": 83.16490241850299
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:00:57.022Z",
+      "isActive": true
+    },
+    {
+      "id": "zxxu87m12",
+      "_id": "zxxu87m12",
+      "coordinates": {
+        "lat": 17.693351888027294,
+        "lng": 83.16488051653465
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:01:08.346Z",
+      "isActive": true
+    },
+    {
+      "id": "2k5cchist",
+      "_id": "2k5cchist",
+      "coordinates": {
+        "lat": 17.69366720124481,
+        "lng": 83.16455560456431
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:01:19.256Z",
+      "isActive": true
+    },
+    {
+      "id": "x0gjlzpkq",
+      "_id": "x0gjlzpkq",
+      "coordinates": {
+        "lat": 17.69318803771691,
+        "lng": 83.16462695408575
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:01:30.270Z",
+      "isActive": true
+    },
+    {
+      "id": "x8jxnhxlk",
+      "_id": "x8jxnhxlk",
+      "coordinates": {
+        "lat": 17.693109838077735,
+        "lng": 83.16463249445395
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:01:41.380Z",
+      "isActive": true
+    },
+    {
+      "id": "m18ump1jb",
+      "_id": "m18ump1jb",
+      "coordinates": {
+        "lat": 17.693662317885355,
+        "lng": 83.16474226129506
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:01:52.650Z",
+      "isActive": true
+    },
+    {
+      "id": "404rrmm0j",
+      "_id": "404rrmm0j",
+      "coordinates": {
+        "lat": 17.693082010862796,
+        "lng": 83.1646071018237
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:02:03.442Z",
+      "isActive": true
+    },
+    {
+      "id": "tgu94goqa",
+      "_id": "tgu94goqa",
+      "coordinates": {
+        "lat": 17.693182356383584,
+        "lng": 83.1647937596277
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:02:14.503Z",
+      "isActive": true
+    },
+    {
+      "id": "zzzs130sh",
+      "_id": "zzzs130sh",
+      "coordinates": {
+        "lat": 17.693477844489227,
+        "lng": 83.16481759065744
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:02:25.597Z",
+      "isActive": true
+    },
+    {
+      "id": "5hxkj42uf",
+      "_id": "5hxkj42uf",
+      "coordinates": {
+        "lat": 17.69331168527387,
+        "lng": 83.16468511292605
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:02:37.075Z",
+      "isActive": true
+    },
+    {
+      "id": "bsvmd5kcw",
+      "_id": "bsvmd5kcw",
+      "coordinates": {
+        "lat": 17.693622353225013,
+        "lng": 83.16479500502408
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:02:47.942Z",
+      "isActive": true
+    },
+    {
+      "id": "pa7u8vwos",
+      "_id": "pa7u8vwos",
+      "coordinates": {
+        "lat": 17.69330993399046,
+        "lng": 83.16475544431434
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:02:59.356Z",
+      "isActive": true
+    },
+    {
+      "id": "fqnom1gt6",
+      "_id": "fqnom1gt6",
+      "coordinates": {
+        "lat": 17.69327693501545,
+        "lng": 83.16481471425134
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:03:10.525Z",
+      "isActive": true
+    },
+    {
+      "id": "3y7s14q9l",
+      "_id": "3y7s14q9l",
+      "coordinates": {
+        "lat": 17.69319029851834,
+        "lng": 83.16461351364045
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:03:21.734Z",
+      "isActive": true
+    },
+    {
+      "id": "0vluhqhmd",
+      "_id": "0vluhqhmd",
+      "coordinates": {
+        "lat": 17.69354026508374,
+        "lng": 83.16474675009547
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:03:32.552Z",
+      "isActive": true
+    },
+    {
+      "id": "2hl6yoliw",
+      "_id": "2hl6yoliw",
+      "coordinates": {
+        "lat": 17.6936579304899,
+        "lng": 83.16452089617097
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:03:43.961Z",
+      "isActive": true
+    },
+    {
+      "id": "mn2skbtvy",
+      "_id": "mn2skbtvy",
+      "coordinates": {
+        "lat": 17.6934495162594,
+        "lng": 83.16469728927062
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:03:54.705Z",
+      "isActive": true
+    },
+    {
+      "id": "hyn2kpate",
+      "_id": "hyn2kpate",
+      "coordinates": {
+        "lat": 17.69318594223277,
+        "lng": 83.1646922519318
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:04:06.124Z",
+      "isActive": true
+    },
+    {
+      "id": "4b90omo2k",
+      "_id": "4b90omo2k",
+      "coordinates": {
+        "lat": 17.693030736929828,
+        "lng": 83.1646907115907
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:04:16.953Z",
+      "isActive": true
+    },
+    {
+      "id": "arnx3fytg",
+      "_id": "arnx3fytg",
+      "coordinates": {
+        "lat": 17.693701990207124,
+        "lng": 83.16454085710139
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:04:27.999Z",
+      "isActive": true
+    },
+    {
+      "id": "vgl01fllr",
+      "_id": "vgl01fllr",
+      "coordinates": {
+        "lat": 17.693224601013757,
+        "lng": 83.16460007023842
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:04:39.505Z",
+      "isActive": true
+    },
+    {
+      "id": "zbxfw95ki",
+      "_id": "zbxfw95ki",
+      "coordinates": {
+        "lat": 17.693115974844545,
+        "lng": 83.1645541584511
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:04:50.690Z",
+      "isActive": true
+    },
+    {
+      "id": "py0w0gxgy",
+      "_id": "py0w0gxgy",
+      "coordinates": {
+        "lat": 17.69356431562585,
+        "lng": 83.16471733133045
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:05:01.916Z",
+      "isActive": true
+    },
+    {
+      "id": "g0lev4gxc",
+      "_id": "g0lev4gxc",
+      "coordinates": {
+        "lat": 17.693951681745766,
+        "lng": 83.1647682034991
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:05:12.829Z",
+      "isActive": true
+    },
+    {
+      "id": "ywc021v13",
+      "_id": "ywc021v13",
+      "coordinates": {
+        "lat": 17.693675334754346,
+        "lng": 83.16453593847591
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:05:24.126Z",
+      "isActive": true
+    },
+    {
+      "id": "nig8x2kb6",
+      "_id": "nig8x2kb6",
+      "coordinates": {
+        "lat": 17.69358776538121,
+        "lng": 83.16463585004746
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:05:35.009Z",
+      "isActive": true
+    },
+    {
+      "id": "4e26w491v",
+      "_id": "4e26w491v",
+      "coordinates": {
+        "lat": 17.693515503417682,
+        "lng": 83.16474575714187
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:05:46.450Z",
+      "isActive": true
+    },
+    {
+      "id": "04q9uw6yn",
+      "_id": "04q9uw6yn",
+      "coordinates": {
+        "lat": 17.693457306817525,
+        "lng": 83.16466808169059
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:05:57.598Z",
+      "isActive": true
+    },
+    {
+      "id": "udgdag1sc",
+      "_id": "udgdag1sc",
+      "coordinates": {
+        "lat": 17.693124637213764,
+        "lng": 83.1645524926456
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:06:08.397Z",
+      "isActive": true
+    },
+    {
+      "id": "ki14gfoag",
+      "_id": "ki14gfoag",
+      "coordinates": {
+        "lat": 17.693692632183758,
+        "lng": 83.16464863078839
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:06:19.501Z",
+      "isActive": true
+    },
+    {
+      "id": "2jh1z49cs",
+      "_id": "2jh1z49cs",
+      "coordinates": {
+        "lat": 17.693408979796036,
+        "lng": 83.16473919509608
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:06:30.524Z",
+      "isActive": true
+    },
+    {
+      "id": "cew2ek6x1",
+      "_id": "cew2ek6x1",
+      "coordinates": {
+        "lat": 17.69324830930688,
+        "lng": 83.16451912523712
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:06:41.657Z",
+      "isActive": true
+    },
+    {
+      "id": "aa7m5g8r5",
+      "_id": "aa7m5g8r5",
+      "coordinates": {
+        "lat": 17.693661416735335,
+        "lng": 83.16451871934831
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:06:52.755Z",
+      "isActive": true
+    },
+    {
+      "id": "jxf1lc1cc",
+      "_id": "jxf1lc1cc",
+      "coordinates": {
+        "lat": 17.69327628017521,
+        "lng": 83.16479708418512
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:07:03.895Z",
+      "isActive": true
+    },
+    {
+      "id": "kbexzvlab",
+      "_id": "kbexzvlab",
+      "coordinates": {
+        "lat": 17.693469384595506,
+        "lng": 83.16483475432977
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:07:15.004Z",
+      "isActive": true
+    },
+    {
+      "id": "4b4ejs07w",
+      "_id": "4b4ejs07w",
+      "coordinates": {
+        "lat": 17.693487552412826,
+        "lng": 83.16461836627329
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:07:26.464Z",
+      "isActive": true
+    },
+    {
+      "id": "ntnhhhooy",
+      "_id": "ntnhhhooy",
+      "coordinates": {
+        "lat": 17.69292107457389,
+        "lng": 83.16480082557226
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:07:37.294Z",
+      "isActive": true
+    },
+    {
+      "id": "dddv1atmk",
+      "_id": "dddv1atmk",
+      "coordinates": {
+        "lat": 17.69316541715015,
+        "lng": 83.16463802601238
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:07:48.335Z",
+      "isActive": true
+    },
+    {
+      "id": "jiim6px88",
+      "_id": "jiim6px88",
+      "coordinates": {
+        "lat": 17.693669621847683,
+        "lng": 83.1645760653308
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:07:59.811Z",
+      "isActive": true
+    },
+    {
+      "id": "ae2139s79",
+      "_id": "ae2139s79",
+      "coordinates": {
+        "lat": 17.69350674685696,
+        "lng": 83.16491481346871
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:08:10.664Z",
+      "isActive": true
+    },
+    {
+      "id": "b80qof9si",
+      "_id": "b80qof9si",
+      "coordinates": {
+        "lat": 17.6934247851565,
+        "lng": 83.16485413314096
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:08:21.689Z",
+      "isActive": true
+    },
+    {
+      "id": "3qkgygaw5",
+      "_id": "3qkgygaw5",
+      "coordinates": {
+        "lat": 17.6932047927448,
+        "lng": 83.16457700339704
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:08:33.118Z",
+      "isActive": true
+    },
+    {
+      "id": "phhp28ozi",
+      "_id": "phhp28ozi",
+      "coordinates": {
+        "lat": 17.693180866730806,
+        "lng": 83.1646913108033
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:08:43.930Z",
+      "isActive": true
+    },
+    {
+      "id": "ij4lslpj1",
+      "_id": "ij4lslpj1",
+      "coordinates": {
+        "lat": 17.69311682808232,
+        "lng": 83.16458142171982
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:08:55.065Z",
+      "isActive": true
+    },
+    {
+      "id": "yo9qs6sc7",
+      "_id": "yo9qs6sc7",
+      "coordinates": {
+        "lat": 17.693747907619063,
+        "lng": 83.16475103188627
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:09:06.192Z",
+      "isActive": true
+    },
+    {
+      "id": "83h1bbtzs",
+      "_id": "83h1bbtzs",
+      "coordinates": {
+        "lat": 17.693517362609498,
+        "lng": 83.16465694158597
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:09:17.205Z",
+      "isActive": true
+    },
+    {
+      "id": "drt32muti",
+      "_id": "drt32muti",
+      "coordinates": {
+        "lat": 17.692990678008996,
+        "lng": 83.16479408424813
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:09:28.333Z",
+      "isActive": true
+    },
+    {
+      "id": "lj1cn8ini",
+      "_id": "lj1cn8ini",
+      "coordinates": {
+        "lat": 17.693147619565426,
+        "lng": 83.16468776210702
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:09:39.752Z",
+      "isActive": true
+    },
+    {
+      "id": "ednmsp4tx",
+      "_id": "ednmsp4tx",
+      "coordinates": {
+        "lat": 17.693070373062902,
+        "lng": 83.16459969595105
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:09:50.524Z",
+      "isActive": true
+    },
+    {
+      "id": "1mll1q388",
+      "_id": "1mll1q388",
+      "coordinates": {
+        "lat": 17.693235440365076,
+        "lng": 83.16480777035224
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:10:01.633Z",
+      "isActive": true
+    },
+    {
+      "id": "89e1z0469",
+      "_id": "89e1z0469",
+      "coordinates": {
+        "lat": 17.69392824227812,
+        "lng": 83.1646719036412
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:10:12.843Z",
+      "isActive": true
+    },
+    {
+      "id": "ic8g827op",
+      "_id": "ic8g827op",
+      "coordinates": {
+        "lat": 17.693496737873318,
+        "lng": 83.16475718689264
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:10:23.860Z",
+      "isActive": true
+    },
+    {
+      "id": "soiqcr39h",
+      "_id": "soiqcr39h",
+      "coordinates": {
+        "lat": 17.693567443789817,
+        "lng": 83.16470572636484
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:10:34.877Z",
+      "isActive": true
+    },
+    {
+      "id": "mdvgxq825",
+      "_id": "mdvgxq825",
+      "coordinates": {
+        "lat": 17.69333355830568,
+        "lng": 83.16464522831699
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:10:46.334Z",
+      "isActive": true
+    },
+    {
+      "id": "yz3w0b8jl",
+      "_id": "yz3w0b8jl",
+      "coordinates": {
+        "lat": 17.693772912592404,
+        "lng": 83.1647615949037
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:10:57.258Z",
+      "isActive": true
+    },
+    {
+      "id": "gldi0hu6a",
+      "_id": "gldi0hu6a",
+      "coordinates": {
+        "lat": 17.69335802640222,
+        "lng": 83.16483492591072
+      },
+      "userId": "nexora-client-user",
+      "timestamp": "2026-07-05T17:11:08.248Z",
+      "isActive": true
+    }
+  ],
+  "nearby_services": [
+    {
+      "id": "hosp-1",
+      "name": "Nexora City Hospital (24/7)",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 17.392,
+        "lng": 78.489
+      },
+      "distance": 0.8,
+      "phone": "+91 40 2345 6789",
+      "status": "Open 24/7",
+      "isOpen": true,
+      "address": "Koti, Hyderabad",
+      "features": [
+        "Trauma Center",
+        "Blood Bank",
+        "ICU"
+      ]
+    },
+    {
+      "id": "hosp-2",
+      "name": "Apollo Emergency Clinic",
+      "category": "hospital",
+      "coordinates": {
+        "lat": 17.375,
+        "lng": 78.465
+      },
+      "distance": 2.5,
+      "phone": "+91 40 9876 5432",
+      "status": "Open 24/7",
+      "isOpen": true,
+      "address": "Nampally, Hyderabad",
+      "features": [
+        "Emergency Ward",
+        "Pharmacy"
+      ]
+    },
+    {
+      "id": "police-1",
+      "name": "Charminar Police Station",
+      "category": "police",
+      "coordinates": {
+        "lat": 17.3616,
+        "lng": 78.4747
+      },
+      "distance": 2.8,
+      "phone": "+91 40 2785 2431",
+      "status": "Open 24/7",
+      "isOpen": true,
+      "address": "Charminar, Hyderabad",
+      "features": [
+        "Night Patrol",
+        "Women Safety Desk"
+      ]
+    },
+    {
+      "id": "police-2",
+      "name": "Central Security Hub",
+      "category": "police",
+      "coordinates": {
+        "lat": 17.402,
+        "lng": 78.498
+      },
+      "distance": 2.2,
+      "phone": "+91 40 2785 2444",
+      "status": "Open 24/7",
+      "isOpen": true,
+      "address": "Himayatnagar, Hyderabad",
+      "features": [
+        "Rapid Response Team",
+        "Harassment Desk"
+      ]
+    },
+    {
+      "id": "fuel-1",
+      "name": "HP AutoAid & Fuel Bunk",
+      "category": "fuel",
+      "coordinates": {
+        "lat": 17.381,
+        "lng": 78.499
+      },
+      "distance": 1.4,
+      "phone": "+91 98480 22338",
+      "status": "Open 24/7",
+      "isOpen": true,
+      "address": "Chaderghat, Hyderabad",
+      "features": [
+        "Petrol",
+        "Diesel",
+        "EV Charging",
+        "Tyre Inflation"
+      ]
+    },
+    {
+      "id": "fuel-2",
+      "name": "Indian Oil Mechanic Hub",
+      "category": "fuel",
+      "coordinates": {
+        "lat": 17.411,
+        "lng": 78.472
+      },
+      "distance": 3.2,
+      "phone": "+91 99081 44550",
+      "status": "Open 24/7 (Mechanic on-call)",
+      "isOpen": true,
+      "address": "Khairatabad, Hyderabad",
+      "features": [
+        "Petrol",
+        "Breakdown Towing",
+        "Mechanic Garage"
+      ]
+    },
+    {
+      "id": "pharm-1",
+      "name": "Apollo Pharmacy 24/7",
+      "category": "pharmacy",
+      "coordinates": {
+        "lat": 17.388,
+        "lng": 78.481
+      },
+      "distance": 0.7,
+      "phone": "+91 40 1122 3344",
+      "status": "Open 24/7",
+      "isOpen": true,
+      "address": "Abids, Hyderabad",
+      "features": [
+        "All Medications",
+        "Delivery Fallback"
+      ]
+    },
+    {
+      "id": "atm-1",
+      "name": "SBI 24/7 Secure ATM",
+      "category": "atm",
+      "coordinates": {
+        "lat": 17.386,
+        "lng": 78.4855
+      },
+      "distance": 0.2,
+      "phone": "1800 11 2211",
+      "status": "Active",
+      "isOpen": true,
+      "address": "Main Road, Abids",
+      "features": [
+        "Cash Withdrawal",
+        "CCTV Secured"
+      ]
+    },
+    {
+      "id": "shop-1",
+      "name": "Nexora 24/7 Safe Shop",
+      "category": "shop",
+      "coordinates": {
+        "lat": 17.383,
+        "lng": 78.488
+      },
+      "distance": 0.3,
+      "phone": "+91 90001 02030",
+      "status": "Open 24/7",
+      "isOpen": true,
+      "address": "Station Road, Hyderabad",
+      "features": [
+        "Food",
+        "Water",
+        "Power Charging",
+        "SOS Call Safe Zone"
+      ]
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alert-1",
+      "title": "Heavy Rainfall Warning",
+      "message": "Indian Meteorological Dept warning: Very heavy rain expected in Hyderabad over the next 6 hours. Avoid low-lying underpasses.",
+      "category": "weather",
+      "severity": "high",
+      "coordinates": {
+        "lat": 17.385,
+        "lng": 78.4867
+      },
+      "timestamp": "2026-07-05T16:40:33.548Z",
+      "isGlobal": true
+    },
+    {
+      "id": "alert-2",
+      "title": "Unsafe Route Alert - Night Security",
+      "message": "Reported harassment / safety incident near Outer Ring Road exit 12. Security patrols increased.",
+      "category": "safety",
+      "severity": "medium",
+      "coordinates": {
+        "lat": 17.35,
+        "lng": 78.52
+      },
+      "timestamp": "2026-07-05T15:40:33.550Z",
+      "isGlobal": false
+    },
+    {
+      "id": "alert-3",
+      "title": "Road Blocked: Maintenance",
+      "message": "CivicLink report verified: Severe road damage under repair on Nampally Station Road. Detour suggested.",
+      "category": "navigation",
+      "severity": "low",
+      "coordinates": {
+        "lat": 17.389,
+        "lng": 78.468
+      },
+      "timestamp": "2026-07-05T14:40:33.556Z",
+      "isGlobal": false
+    }
+  ]
+}

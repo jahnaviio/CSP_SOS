@@ -1,0 +1,18 @@
+{
+  "name": "Nexora Civic Emergency System",
+  "short_name": "Nexora",
+  "description": "Where urgency meets action. Real-world emergency response and civic assistance.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0b0f",
+  "theme_color": "#0a0b0f",
+  "icons": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
